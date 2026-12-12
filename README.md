@@ -467,6 +467,10 @@ focus goes. The steps were written from that, and are proven on Bootstrap 5.3.9
 and 4.6.2 (the demo site) and on a Drupal 11 site with the free theme
 `bootstrap5`, in English, with Chromium.
 
+## Sponsor
+
+Webship-js, its step packs, Webship Workspace and its plugins are free and open source. If they help your team, please [sponsor Webship](https://webship.co/sponsor). Sponsorship keeps them working with every new release of the platforms they test.
+
 ## License
 
 MIT
