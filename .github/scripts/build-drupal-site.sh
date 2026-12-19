@@ -42,7 +42,7 @@ done
 ddev drush theme:enable bootstrap5 -y < /dev/null
 ddev drush config:set system.theme default bootstrap5 -y < /dev/null
 
-cp "$HERE/drupal-content.php" "$SITE_DIR/drupal-content.php"
+cp "$HERE/drupal-content.php" "$HERE/views.view.frontpage.yml" "$SITE_DIR/"
 ddev drush php:script drupal-content.php < /dev/null
 ddev drush cache:rebuild < /dev/null
 
